@@ -1,0 +1,21 @@
+{
+  "einkaufsliste": [
+    { "name": "Bio-Bananen", "menge": "1 Staude" },
+    { "name": "Avocados", "menge": "2 Stück" },
+    { "name": "Rispentomaten", "menge": "500g" },
+    { "name": "Frischer Spinat", "menge": "1 Packung" },
+    { "name": "Hafermilch (Barista)", "menge": "3 Liter" },
+    { "name": "Griechischer Joghurt", "menge": "1 Becher" },
+    { "name": "Feta-Käse", "menge": "2 Packungen" },
+    { "name": "Butter", "menge": "1 Stück" },
+    { "name": "Vollkorn-Spaghetti", "menge": "2 Packungen" },
+    { "name": "Gehackte Tomaten", "menge": "4 Dosen" },
+    { "name": "Kaffeebohnen", "menge": "1 kg" },
+    { "name": "Kichererbsen", "menge": "2 Dosen" },
+    { "name": "Dinkel-Vollkornbrot", "menge": "1 Stück" },
+    { "name": "Weltmeisterbrötchen", "menge": "4 Stück" },
+    { "name": "Toilettenpapier", "menge": "1 Packung" },
+    { "name": "Spülmaschinentabs", "menge": "1 Packung" },
+    { "name": "Flüssigseife", "menge": "1 Nachfüllpack" }
+  ]
+}
